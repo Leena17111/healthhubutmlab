@@ -1,0 +1,22 @@
+# Maven target folder
+/target/
+
+# Logs
+*.log
+
+# IDE settings
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Java
+*.class
+
+# Temporary files
+*.tmp
+*.swp
